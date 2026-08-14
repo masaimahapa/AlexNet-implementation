@@ -1,0 +1,12 @@
+name: alexnet-cifar10
+channels:
+  - pytorch
+  - conda-forge
+dependencies:
+  - python=3.8
+  - pytorch=1.6
+  - torchvision=0.7
+  - numpy=1.19
+  - pandas=1.1
+  - matplotlib=3.3
+  - jupyterlab=2.2
