@@ -48,3 +48,7 @@ The implementation follows the broad AlexNet pattern: five convolutional layers 
 
 - [ImageNet Classification with Deep Convolutional Neural Networks](https://papers.nips.cc/paper/4824-imagenet-classification-with-deep-convolutional-neural-networks.pdf)
 - [CIFAR-10 dataset](https://www.cs.toronto.edu/~kriz/cifar.html)
+
+## License
+
+Licensed under the [MIT License](LICENSE).
